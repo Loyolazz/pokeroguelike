@@ -1,0 +1,18 @@
+0 verbose cli /Users/arthuraraujoloyola/.nvm/versions/node/v22.22.2/bin/node /Users/arthuraraujoloyola/.nvm/versions/node/v22.22.2/bin/npm
+1 info using npm@10.9.7
+2 info using node@v22.22.2
+3 silly config load:file:/Users/arthuraraujoloyola/.nvm/versions/node/v22.22.2/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/arthuraraujoloyola/Documents/PokeRogueLike/.npmrc
+5 silly config load:file:/Users/arthuraraujoloyola/.npmrc
+6 silly config load:file:/Users/arthuraraujoloyola/.nvm/versions/node/v22.22.2/etc/npmrc
+7 verbose title npm config list
+8 verbose argv "config" "list" "--json"
+9 verbose logfile logs-max:10 dir:/Users/arthuraraujoloyola/Documents/PokeRogueLike/.npm-cache/_logs/2026-05-16T13_18_11_908Z-
+10 verbose logfile /Users/arthuraraujoloyola/Documents/PokeRogueLike/.npm-cache/_logs/2026-05-16T13_18_11_908Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 verbose cwd /Users/arthuraraujoloyola/Documents/PokeRogueLike
+13 verbose os Darwin 25.3.0
+14 verbose node v22.22.2
+15 verbose npm  v10.9.7
+16 verbose exit 0
+17 info ok
